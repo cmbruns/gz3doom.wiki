@@ -1,4 +1,4 @@
-* Install GZ3Doom 1.8.6_i (or later version)
+* Install GZ3Doom 1.8.6_i (or later version) https://github.com/cmbruns/gz3doom/releases
 * If you have the Oculus VR service installed, run "Configuration Utility"
   * Click Tools->Rift Display Mode...
     * Select "Extend Desktop to the HMD"
