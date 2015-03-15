@@ -6,4 +6,8 @@
     * Close Rift Display Mode Window
   * Tools->Service->Pause
     * Yes, I'm Sure
-* Run GZ3Doom
+* Run GZ3Doom. The following command line options can be very useful:
+  * "+fullscreen 1" launches game in full screen mode (required for Oculus Rift)
+  * "+vr_mode 8" launch in Oculus Rift mode
+  * "+vid_adapter 2" uses your second monitor. Use whatever monitor corresponds to your Oculus Rift
+  * "-width 1920 -height 1080" sets basic video resolution. Use these values for the Rift. Notice these options use a minus "-" rather than a plus "+".
