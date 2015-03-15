@@ -11,3 +11,4 @@
   * "+vr_mode 8" launch in Oculus Rift mode
   * "+vid_adapter 2" uses your second monitor. Use whatever monitor corresponds to your Oculus Rift
   * "-width 1920 -height 1080" sets basic video resolution. Use these values for the Rift. Notice these options use a minus "-" rather than a plus "+". Options with a plus can also be typed at the doom console ("~") at while playing.
+  * "-iwad doom -warp 1 1 -skill 3" Uses game file doom.wad (if you have it), starts in episode 1, level 1, at difficulty 3.
