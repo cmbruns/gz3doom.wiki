@@ -15,3 +15,4 @@
 
 ### Troubleshooting:
 * If the image judders in the DK2, try setting the DK2 as your primary monitor.
+  * Tip: After setting the DK2 as your primary monitor, you can switch back and forth to another primary monitor by switching the DK2 power switch on and off.
