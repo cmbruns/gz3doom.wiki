@@ -10,9 +10,9 @@ GZ3Doom adds several console variables, in addition to the standard ones provide
 | vr_ipd       | Float    | 0.062 | meters        |  |
 | vr_lowpersist | Boolean | true | | Uses "low persistence" mode on the Oculus Rift DK2 |
 | vr_mode      | Integer | 0 | | |
-| vr_player_height_meters | Float | 1.75f | Used for stereo 3D |
-| vr_rift_aspect | Float | 640.0/800.0 |  Used for stereo 3D |
-| vr_rift_fov  | Float | 117.4f |  DEGREES |
+| vr_player_height_meters | Float | 1.75f | meters | Used for stereo 3D |
+| vr_rift_aspect | Float | 640.0/800.0 | dimensionless | Used for stereo 3D |
+| vr_rift_fov  | Float | 117.4f | degrees | |
 | vr_screendist | | |
 | vr_sprite_scale | Float | 0.4 | screen widths | weapon size |
 | vr_swap      | Boolean | false | | |
