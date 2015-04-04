@@ -5,12 +5,12 @@ GZ3Doom adds several console variables, in addition to the standard ones provide
 
 | CVAR         | Type     | Default Value | Units | Description |
 | -------------|----------|-------|---------------|-------------|
-| vr_device    | Int  | 2     |               | 1 for DK1, 2 for DK2 (Default to DK2) |
-| vr_hud_scale | Float    | 0.4   | screen widths | menu/message size, default value is 0.4 |
-| vr_ipd       | Float    | 0.062 | meters        |  |
+| vr_device    | Int  | 2     |               | 1 for DK1, 2 for DK2, automatically detected if present |
+| vr_hud_scale | Float    | 0.4   | screen widths | menu/message size |
+| vr_ipd       | Float    | 0.062 | meters        | distance between player's eyes, used for stereo 3D, read from Rift SDK, if available |
 | vr_lowpersist | Bool | true | | Uses "low persistence" mode on the Oculus Rift DK2 |
-| vr_mode      | Int | 0 | | |
-| vr_player_height_meters | Float | 1.75f | meters | Used for stereo 3D |
+| vr_mode      | Int | 0 | | Chooses various stereoscopic modes |
+| vr_player_height_meters | Float | 1.75f | meters | Player's height. read from Rift SDK, if available |
 | vr_rift_aspect | Float | 0.8 |  | Used for stereo 3D |
 | vr_rift_fov  | Float | 117.4f | degrees | |
 | vr_screendist | | |
