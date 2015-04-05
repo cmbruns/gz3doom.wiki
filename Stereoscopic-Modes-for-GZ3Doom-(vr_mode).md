@@ -1,6 +1,8 @@
 ## vr_mode 0
 Mono/Off/Normal
+
 ## vr_mode 1
+
 Green-Magenta Anaglyph
 ## vr_mode 2
 Red-Cyan Anaglyph
