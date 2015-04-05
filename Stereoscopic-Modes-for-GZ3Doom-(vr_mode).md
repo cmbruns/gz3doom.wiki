@@ -1,5 +1,6 @@
 ## vr_mode 0
-**Mono/Off/Normal**![normal doom head](https://raw.githubusercontent.com/cmbruns/gz3doom/master/gz3doom/images/DoomStatusHead.png)
+**Mono/Off/Normal**
+![normal doom head](https://raw.githubusercontent.com/cmbruns/gz3doom/master/gz3doom/images/DoomStatusHead.png)
 ![screenshot of normal mode](https://raw.githubusercontent.com/cmbruns/gz3doom/master/gz3doom/images/doom_vr_mode_0.png)
 
 ## vr_mode 1
