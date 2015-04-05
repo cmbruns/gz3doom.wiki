@@ -1,6 +1,6 @@
 ## vr_mode 0
 Mono/Off/Normal
-
+![vr_mode 0 screenshot](raw.githubusercontent.com/cmbruns/gz3doom/master/gz3doom/images/doom_vr_mode_0.png)
 ## vr_mode 1
 
 Green-Magenta Anaglyph
