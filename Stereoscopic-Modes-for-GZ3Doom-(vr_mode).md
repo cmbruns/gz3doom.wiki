@@ -1,3 +1,16 @@
+GZ3Doom provides several different stereoscopic 3D modes, so you can play Doom in 3D using various 3D glasses, 3D monitors, 3D TV, and virtual reality headsets.
+
+There are two ways to change the stereo 3D mode in GZ3Doom; both use the "vr_mode" command:
+1. Type "**vr_mode <mode_number>**" at the in-game GZ3Doom console.
+2. Launch gz3doom from the command line, including "**+vr_mode <mode_number>**" in the list of command-line arguments.
+
+For example, type
+> vr_mode 8
+
+to enter Oculus Rift mode.
+
+## List of Stereoscopic Modes in GZ3Doom
+
 ### vr_mode 0
 **Mono/Off/Normal**  
 
