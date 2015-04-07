@@ -34,8 +34,6 @@ vr_mode 1 utilizes colored anaglyph glasses, with a green lens on the left, and 
 ### vr_mode 2
 **Red-Cyan Anaglyph**
 
-
-
 vr_mode 2 utilizes colored anaglyph glasses, with a red lens on the left, and a cyan lens on the right. Just as I have been doing since the late 1900s, if you send me a nice [email](mailto:gz3doom@rotatingpenguin.com), I will mail you a pair of paper glasses.
 
 ![doom head wearing red-cyan anaglyph glasses](https://raw.githubusercontent.com/cmbruns/gz3doom/master/gz3doom/images/DoomStatusHead_red_cyan.png)
@@ -44,9 +42,9 @@ vr_mode 2 utilizes colored anaglyph glasses, with a red lens on the left, and a 
 ***
 
 ### vr_mode 3
-**Side-by-Side**  
+**Side-by-Side**
 
-Combine "vr_mode 3" with "vr_swap"
+Combine "vr_mode 3" with "vr_swap 1" to permit cross-eyed stereoscopic viewing.
 
 ![screenshot of side-by-side mode](https://raw.githubusercontent.com/cmbruns/gz3doom/master/gz3doom/images/doom_vr_mode_3.png)
 
@@ -76,7 +74,14 @@ This mode is how I play GZ3Doom on my 3D TV. Select side-by-side mode on your TV
 ***
 
 ### vr_mode 7
-**Quad-Buffered**  
+**Quad-Buffered**
+
+For vr_mode 7 to work with nvidia 3D vision glasses, you need:
+* NVIDIA 3D Vision system installed and working
+* Supported 3D monitor, **set to 120 Hz refresh rate**
+* GZ3Doom displayed on that monitor in true fullscreen mode
+* **vr_mode 7** activated
+  
 ![doom head wearing nvidia 3d vision glasses](https://raw.githubusercontent.com/cmbruns/gz3doom/master/gz3doom/images/DoomStatusHead_quad.png)
 ![nvidia 3d vision kit](https://raw.githubusercontent.com/cmbruns/gz3doom/master/gz3doom/images/nvidia3dvisionkit.png)
 ![screenshot of quad-buffered mode](https://raw.githubusercontent.com/cmbruns/gz3doom/master/gz3doom/images/doom_vr_mode_7.png)
@@ -84,6 +89,9 @@ This mode is how I play GZ3Doom on my 3D TV. Select side-by-side mode on your TV
 ***
 
 ### vr_mode 8
-**Oculus Rift**  
+**Oculus Rift**
+
+Works with Oculus Rift DK1 and DK2. See for more details.
+
 ![doom head wearing oculus rift dk2](https://raw.githubusercontent.com/cmbruns/gz3doom/master/gz3doom/images/DoomStatusHead_oculus.png)
 ![screenshot of oculus rift mode](https://raw.githubusercontent.com/cmbruns/gz3doom/master/gz3doom/images/doom_vr_mode_8.png)
