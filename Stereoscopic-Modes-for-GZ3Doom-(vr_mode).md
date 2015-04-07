@@ -100,7 +100,7 @@ For vr_mode 7 to work with nvidia 3D vision glasses, you need:
 ### vr_mode 8
 **Oculus Rift**
 
-Works with Oculus Rift DK1 and [DK2](https://www.oculus.com/dk2/). See [[]] for more details.
+Works with Oculus Rift DK1 and [DK2](https://www.oculus.com/dk2/). See [[How-to-run-GZ3Doom-on-Oculus-Rift-Development-Kit-2-(DK2)]] for more details.
 
 ![doom head wearing oculus rift dk2](https://raw.githubusercontent.com/cmbruns/gz3doom/master/gz3doom/images/DoomStatusHead_oculus.png)
 ![screenshot of oculus rift mode](https://raw.githubusercontent.com/cmbruns/gz3doom/master/gz3doom/images/doom_vr_mode_8.png)
