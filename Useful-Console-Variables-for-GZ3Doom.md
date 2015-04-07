@@ -1,4 +1,4 @@
-GZ3Doom adds several console variables, in addition to the standard ones provided by zdoom and gzdoom.
+GZ3Doom adds several console variables, in addition to the standard ones provided by [zdoom](http://zdoom.org/wiki/CVARs) and gzdoom.
 
 ## Console Variables Specific to GZ3Doom:
 
