@@ -51,6 +51,8 @@ Combine "vr_mode 3" with "vr_swap 1" to permit cross-eyed stereoscopic viewing.
 
 vr_mode 3 is also recommend for use with [Trinus Gyre](http://oddsheepgames.com/trinus/).
 
+![doom head with eyes crossed](https://raw.githubusercontent.com/cmbruns/gz3doom/master/gz3doom/images/DoomStatusHead_crosseye.png)
+![google cardboard](https://raw.githubusercontent.com/cmbruns/gz3doom/master/gz3doom/images/cardboard.png)
 ![screenshot of side-by-side mode](https://raw.githubusercontent.com/cmbruns/gz3doom/master/gz3doom/images/doom_vr_mode_3.png)
 
 ***
@@ -93,7 +95,7 @@ For vr_mode 7 to work with nvidia 3D vision glasses, you need:
   
 ![doom head wearing nvidia 3d vision glasses](https://raw.githubusercontent.com/cmbruns/gz3doom/master/gz3doom/images/DoomStatusHead_quad.png)
 ![nvidia 3d vision kit](https://raw.githubusercontent.com/cmbruns/gz3doom/master/gz3doom/images/nvidia3dvisionkit.png)
-![screenshot of quad-buffered mode](https://raw.githubusercontent.com/cmbruns/gz3doom/master/gz3doom/images/doom_vr_mode_7.png)
+![screenshot of quad-buffered mode](https://raw.githubusercontent.com/cmbruns/gz3doom/master/gz3doom/images/doom_vr_mode_7synth.png)
 
 ***
 
