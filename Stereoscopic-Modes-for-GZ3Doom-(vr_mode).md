@@ -60,6 +60,10 @@ This mode is how I play GZ3Doom on my 3D TV. Select side-by-side mode on your TV
 
 ![screenshot of side-by-side narrow mode](https://raw.githubusercontent.com/cmbruns/gz3doom/master/gz3doom/images/doom_vr_mode_4.png)
 
+Example of what your 3D TV mode menu might look like. (Choose the side-by-side one...):
+
+![TV mode menu](https://raw.githubusercontent.com/cmbruns/gz3doom/master/gz3doom/images/sbs_mode.png)
+
 ***
 
 ### vr_mode 5
