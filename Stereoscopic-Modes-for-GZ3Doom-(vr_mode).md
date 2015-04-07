@@ -14,20 +14,30 @@ to enter Oculus Rift mode.
 ### vr_mode 0
 **Mono/Off/Normal**  
 
+Setting vr_mode to zero (0) disables stereoscopic 3D. In this mode, gameplay is the same as ordinary flatty gzdoom.
+
 ![normal doom head](https://raw.githubusercontent.com/cmbruns/gz3doom/master/gz3doom/images/DoomStatusHead.png)
 ![screenshot of normal mode](https://raw.githubusercontent.com/cmbruns/gz3doom/master/gz3doom/images/doom_vr_mode_0.png)
 
 ***
 
 ### vr_mode 1
-**Green-Magenta Anaglyph**  
+**Green-Magenta Anaglyph**
+
+vr_mode 1 utilizes colored anaglyph glasses, with a green lens on the left, and a magenta lens on the right. This modern take on the anaglyph 3D technique has a better brightness balance between the two eyes, compared to the more traditional red/cyan color scheme (vr_mode 2).
+
 ![doom head wearing green-magenta anaglyph glasses](https://raw.githubusercontent.com/cmbruns/gz3doom/master/gz3doom/images/DoomStatusHead_green_magenta.png)
 ![screenshot of green-magenta anaglyph mode](https://raw.githubusercontent.com/cmbruns/gz3doom/master/gz3doom/images/doom_vr_mode_1.png)
 
 ***
 
 ### vr_mode 2
-**Red-Cyan Anaglyph**  
+**Red-Cyan Anaglyph**
+
+
+
+vr_mode 2 utilizes colored anaglyph glasses, with a red lens on the left, and a cyan lens on the right. Just as I have been doing since the late 1900s, if you send me a nice [email](mailto:gz3doom@rotatingpenguin.com), I will mail you a pair of paper glasses.
+
 ![doom head wearing red-cyan anaglyph glasses](https://raw.githubusercontent.com/cmbruns/gz3doom/master/gz3doom/images/DoomStatusHead_red_cyan.png)
 ![screenshot of red-cyan anaglyph mode](https://raw.githubusercontent.com/cmbruns/gz3doom/master/gz3doom/images/doom_vr_mode_2.png)
 
@@ -36,12 +46,16 @@ to enter Oculus Rift mode.
 ### vr_mode 3
 **Side-by-Side**  
 
+Combine "vr_mode 3" with "vr_swap"
+
 ![screenshot of side-by-side mode](https://raw.githubusercontent.com/cmbruns/gz3doom/master/gz3doom/images/doom_vr_mode_3.png)
 
 ***
 
 ### vr_mode 4
 **Side-by-Side Narrow**  
+
+This mode is how I play GZ3Doom on my 3D TV. Select side-by-side mode on your TV.
 
 ![screenshot of side-by-side narrow mode](https://raw.githubusercontent.com/cmbruns/gz3doom/master/gz3doom/images/doom_vr_mode_4.png)
 
