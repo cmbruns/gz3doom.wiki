@@ -1,9 +1,16 @@
 GZ3Doom provides several different stereoscopic 3D modes, so you can play Doom in 3D using various 3D glasses, 3D monitors, 3D TV, and virtual reality headsets.
 
-1. [vr_mode 0](### vr_mode 0)
-1. [vr_mode 1](### vr_mode 1)
-1. [vr_mode 2](### vr_mode 2)
+Stereoscopic Modes in GZ3Doom:
+
+1. [vr_mode 0](#vr_mode-0)
+1. [vr_mode 1](#vr_mode-1)
+1. [vr_mode 2](#vr_mode-2)
 1. [vr_mode 3](#vr_mode-3)
+1. [vr_mode 4](#vr_mode-4)
+1. [vr_mode 5](#vr_mode-5)
+1. [vr_mode 6](#vr_mode-6)
+1. [vr_mode 7](#vr_mode-7)
+1. [vr_mode 8](#vr_mode-8)
 
 ## How to set the vr_mode
 
