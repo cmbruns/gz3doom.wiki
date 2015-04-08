@@ -6,7 +6,7 @@ Stereoscopic Modes in GZ3Doom:
 1. [vr_mode 1 (Green-Magenta Anaglyph)](#vr_mode-1)
 1. [vr_mode 2 (Red-Cyan Anaglyph)](#vr_mode-2)
 1. [vr_mode 3 (Side-by-Side)](#vr_mode-3)
-1. [vr_mode 4 (Side-by-Side Squished)](#vr_mode-4)
+1. [vr_mode 4 (Side-by-Side Narrow)](#vr_mode-4)
 1. [vr_mode 5 (Left Eye View)](#vr_mode-5)
 1. [vr_mode 6 (Right Eye View)](#vr_mode-6)
 1. [vr_mode 7 (Quad-buffered)](#vr_mode-7)
