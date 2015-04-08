@@ -74,8 +74,9 @@ vr_mode 3 is also recommend for use with [Trinus Gyre](http://oddsheepgames.com/
 ### vr_mode 4
 **Side-by-Side Narrow**  
 
-This mode is how I play GZ3Doom on my 3D TV. Select side-by-side mode on your TV.
+This mode is how I play GZ3Doom on my 3D TV. Select side-by-side mode on your TV.  
 
+![doom head wearing samsung 3d tv glasses](https://raw.githubusercontent.com/cmbruns/gz3doom/master/gz3doom/images/DoomStatusHead_samsung.png)
 ![screenshot of side-by-side narrow mode](https://raw.githubusercontent.com/cmbruns/gz3doom/master/gz3doom/images/doom_vr_mode_4.png)
 
 Example of what your 3D TV mode menu might look like. (Choose the side-by-side one...):
