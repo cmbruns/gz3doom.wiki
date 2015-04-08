@@ -3,7 +3,7 @@ GZ3Doom provides several different stereoscopic 3D modes, so you can play Doom i
 1. [vr_mode 0](### vr_mode 0)
 1. [vr_mode 1](### vr_mode 1)
 1. [vr_mode 2](### vr_mode 2)
-1. [vr_mode 3](#vr_mode 3)
+1. [vr_mode 3](#vr_mode-3)
 
 ## How to set the vr_mode
 
