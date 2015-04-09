@@ -24,7 +24,7 @@ For example, type
 
 to enter Oculus Rift mode.
 
-For more information about GZ3Doom console commands, visit [[Useful-Console-Variables-for-GZ3Doom]]
+For more information about GZ3Doom console commands, visit [[Console-Variables]]
 
 ## List of Stereoscopic Modes in GZ3Doom
 
