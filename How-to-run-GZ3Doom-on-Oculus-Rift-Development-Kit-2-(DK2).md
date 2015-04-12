@@ -4,9 +4,11 @@
     * Select "Extend Desktop to the HMD"
     * Check "DK1 Legacy App Support"
     * Close Rift Display Mode Window
-  * Tools->Service->Pause
+  * Tools->Service->Pause (ONLY FOR GZ3DOOM VERSIONS 1.8.6_k and earlier)
     * Yes, I'm Sure
-* Run GZ3Doom. The following command line options can be very useful:
+* Run GZ3Doom. 
+    * Use one of the installed Rift startup macros to set everything up just so, on the correct monitor.
+* The following command line options can be very useful:
   * "+fullscreen 1" -- launches game in full screen mode (required for Oculus Rift)
   * "+vr_mode 8" -- launch in Oculus Rift mode
   * "+vid_adapter 2" -- uses your second monitor. Use whatever monitor corresponds to your Oculus Rift
