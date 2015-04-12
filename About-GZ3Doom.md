@@ -22,7 +22,7 @@ To activate the zdoom console, press "~" (tilde, above the TAB key).
 *     8 Oculus Rift
 
 ## Download
-Download the GZ3Doom Installer for Windows here.
+Download the GZ3Doom Installer for Windows [here](https://github.com/cmbruns/gz3doom/releases).
 
 ## Known Issues
 
