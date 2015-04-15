@@ -18,3 +18,6 @@ http://store.steampowered.com/app/2390/
 
 ## Hexen: 
 http://store.steampowered.com/app/2360/
+
+## Shareware Doom (first episode of Doom 1)
+http://www.doomworld.com/pageofdoom/shareware.html
