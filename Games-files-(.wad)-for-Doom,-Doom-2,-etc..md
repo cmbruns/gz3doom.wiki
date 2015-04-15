@@ -1,6 +1,6 @@
 To play the full games Doom, Doom2, Heretic, Hexen, etc. with GZ3Doom, you first need to obtain the .wad game data files for those games.
 
-If you have one of those games installed, copy the .wad file from the install folder into your GZ3Doom folder.
+If you have one of those games installed, copy the .wad file from the install folder into your GZ3Doom folder. Or drag the .wad file onto the GZ3Doom executable.
 
 Steam has doom engine games for sale:
 
