@@ -1,4 +1,5 @@
 - [ ] Change version number in top level CMakeLists.txt
+- [ ] Rerun CMake
 - [ ] Build in Release mode (so vcredist_x86.exe libs will work)
 - [ ] Test:
   - [ ] Does crosshair work in Rift mode?
