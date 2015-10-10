@@ -7,13 +7,16 @@
   - [ ] Does intermission screen work (well enough) in Rift mode?
   - [ ] Does Rift mode work?
   - [ ] Does green/cyan mode work?
-- [ ] Write release notes.
 - [ ] Update web page
 - [ ] Git commit locally
 - [ ] Rerun CMake
 - [ ] Create installer by building PACKAGE target.
+- [ ] Test installer.
 - [ ] Create a release tag, like "GZ3Doom1.8.6_i"
-- [ ] Commit changes to github
+- [ ] Push changes to github *INCLUDE TAGS*
+- [ ] Draft a new release at github.
+- [ ] Write release notes.
+- [ ] Drag Windows installer to release
 - [ ] Post download to site.
 - [ ] Post announcement on the web site and the usual forums.
 - [ ] Post a new demo video.
