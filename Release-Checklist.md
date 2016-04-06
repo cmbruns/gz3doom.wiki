@@ -5,7 +5,9 @@
   - [ ] Does crosshair work in Rift mode?
   - [ ] Do menus work in Rift mode?
   - [ ] Does intermission screen work (well enough) in Rift mode?
-  - [ ] Does Rift mode work?
+  - [ ] Is the invulnerability inverted effect usable in Rift mode?
+  - [ ] Is the radiation suite green effect uniform in Rift mode?
+  - [ ] Is the night vision effect usable in Rift mode?
   - [ ] Does green/cyan mode work?
 - [ ] Update web page
 - [ ] Git commit locally
