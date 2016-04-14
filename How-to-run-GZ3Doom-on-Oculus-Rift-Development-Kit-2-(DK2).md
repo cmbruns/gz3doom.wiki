@@ -1,6 +1,7 @@
 * Install recent display driver version for your video card
 * Install the Oculus Rift Runtime version 1.3 https://www.oculus.com/en-us/setup/
 * Test the Oculus Rift Home scene in the Oculus Rift to make sure your Rift functions
+* On the desktop Oculus app, select (Gear Icon)->Settings->General->Unknown Sources->Enabled
 * Install GZ3Doom 1.8.6_d (or later version) https://github.com/cmbruns/gz3doom/releases
 * Obtain a .WAD file for the game you want to play (http://zdoom.org/wiki/IWAD), and place the .WAD file in the same folder you installed GZ3Doom to.
 * Run GZ3Doom. 
