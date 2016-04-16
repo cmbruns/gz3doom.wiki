@@ -1,4 +1,4 @@
-- [ ] Change version number in top level CMakeLists.txt
+- [ ] Change version number in top level CMakeLists.txt, and in src/version.h
 - [ ] Rerun CMake
 - [ ] Rebuild in Release mode (so vcredist_x86.exe libs will work)
 - [ ] Test:
