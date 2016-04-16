@@ -20,6 +20,5 @@
 - [ ] Draft a new release at github.
 - [ ] Write release notes.
 - [ ] Drag Windows installer to release
-- [ ] Post download to site.
+- [ ] Publish release
 - [ ] Post announcement on the web site and the usual forums.
-- [ ] Post a new demo video.
