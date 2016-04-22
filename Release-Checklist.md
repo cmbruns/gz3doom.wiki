@@ -9,7 +9,7 @@
   - [ ] Is the radiation suite green effect uniform in Rift mode? (idbeholdr)
   - [ ] Is the night vision effect usable in Rift mode? (idbeholdL)
   - [ ] Does the console work? (~)
-  - [ ] Does green/cyan mode work?
+  - [ ] Does green/magenta mode work?
 - [ ] Update web page
 - [ ] Git commit locally
 - [ ] Rerun CMake
