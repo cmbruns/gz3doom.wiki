@@ -6,7 +6,7 @@
   - [ ] Do menus work in Rift mode?
   - [ ] Does intermission screen work (well enough) in Rift mode?
   - [ ] Is the invulnerability inverted effect usable in Rift mode? (idbeholdv)
-  - [ ] Is the radiation suite green effect uniform in Rift mode? (idbeholdr)
+  - [ ] Is the radiation suit green effect uniform in Rift mode? (idbeholdr)
   - [ ] Is the night vision effect usable in Rift mode? (idbeholdL)
   - [ ] Does the console work? (~)
   - [ ] Does green/magenta mode work?
