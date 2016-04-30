@@ -105,7 +105,8 @@ Example of what your 3D TV mode menu might look like. (Choose the side-by-side o
 For vr_mode 7 to work with nvidia 3D vision glasses, you need:
 * NVIDIA 3D Vision system installed and working
 * Supported 3D monitor, **set to 120 Hz refresh rate**
-* GZ3Doom displayed on that monitor in true fullscreen mode
+* GZ3Doom displayed on that monitor in true fullscreen mode (Options->Set Video Mode->Fullscreen->Yes)
+* In GZ3Doom 1.8.10e or later, "vr_enabled_quadbuffer = true" in the console, then restart
 * **vr_mode 7** activated
   
 ![doom head wearing nvidia 3d vision glasses](https://raw.githubusercontent.com/cmbruns/gz3doom/master/gz3doom/images/DoomStatusHead_quad.png)
