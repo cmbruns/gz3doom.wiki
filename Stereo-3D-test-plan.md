@@ -5,8 +5,8 @@ Test each of the 3D Modes:
 * Anaglyph Green/Magenta (vr_mode 1)
 * Anaglyph Red/Cyan (vr_mode 2)
 * Anaglyph Blue/Yellow (vr_mode 10)
-* Left Eye (vr_mode 3)
-* Right Eye (vr_mode 4)
+* Left Eye (vr_mode 5)
+* Right Eye (vr_mode 6)
 * Quad buffered (vr_mode 7)
 
 In each of these conditions:
@@ -15,5 +15,6 @@ In each of these conditions:
 * Radiation suit (type 'idbeholdr' during doom play)
 * Using menus (press ESCAPE etc.)
 * With automap shown (TAB)
+* With console open (~)
 * Invoking the 3D mode on the command line at startup (include "+vr_mode 7", say, on command line)
 * When quad buffered stereo is enabled/disabled (gl_enable_quadbuffered 1/0)
