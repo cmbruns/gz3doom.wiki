@@ -14,3 +14,5 @@ In each of these conditions:
 * Invulnerability Mode
 * Radiation suit
 * Using menus
+* Invoking the 3D mode on the command line at startup
+* When quad buffered stereo is enabled/disabled
