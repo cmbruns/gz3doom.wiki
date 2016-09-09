@@ -5,9 +5,12 @@ Test each of the 3D Modes:
 * Anaglyph Green/Magenta
 * Anaglyph Red/Cyan
 * Anaglyph Blue/Yellow
+* Left Eye
+* Right Eye
 * Quad buffered
 
 In each of these conditions:
 * Normal
 * Invulnerability Mode
 * Radiation suit
+* Using menus
