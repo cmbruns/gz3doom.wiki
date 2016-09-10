@@ -16,5 +16,6 @@ In each of these conditions:
 * Using menus (press ESCAPE etc.)
 * With automap shown (TAB)
 * With console open (~)
+* Both full-screen and in-window modes
 * Invoking the 3D mode on the command line at startup (include "+vr_mode 7", say, on command line)
 * When quad buffered stereo is enabled/disabled (gl_enable_quadbuffered 1/0)
